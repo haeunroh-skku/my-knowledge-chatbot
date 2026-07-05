@@ -1,0 +1,20 @@
+# 환경변수 / API 키
+.env
+
+# 개인 학습 노트 (레포에는 예시만 포함)
+notes/
+my_knowledge_bot/notes/
+
+# 벡터 DB (용량이 크고, 노트가 바뀌면 재생성해야 함)
+vectorstore/
+my_knowledge_bot/vectorstore/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+
+# 노트북 체크포인트
+.ipynb_checkpoints/
+
+# OS 파일
+.DS_Store

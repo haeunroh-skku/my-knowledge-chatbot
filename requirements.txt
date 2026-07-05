@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+langchain-community
+langchain-core
+chromadb
+tiktoken
+unstructured
+markdown
+ipywidgets
+python-dotenv
